@@ -48,3 +48,9 @@ Skill 版本 本目录内的 `site-view-render/SKILL.md`。
 - 工具返回文件标识 `exec-76dcf3b3-c4de-4aa1-883c-90693572241e.png`。
 
 > Execute site-view-render on the attached Rhino perspective as an image edit with exact geometry. Apply warm light concrete, pale gray podium, and slight sage accents only to the existing outlined rear landscape. Place a few extremely small pedestrians on the courtyard walkway. Exactly retain every existing tower, step in each silhouette, gap, road and podium position. Use the source as an underlay. Keep the image framing and original horizon-free camera. White background. No text. No new physical features or landscaping geometry.
+
+## 复跑：总平面与鸟瞰材质试图
+
+- 总平面输入 `examples/input/site-plan-02.png`，为 Rhino 8 Top 导出。使用项目 `site-view-render` 与 Codex 内置 ImageGen，以原图为编辑底图。指令要求保持正投影、朝向、街道交叉口、各地块、建筑轮廓、庭院及水体，采用浅暖石材和暖灰铺地，并在庭院附近既有铺装面表现三名行人。
+- 输出 `examples/output/final-plan.png`，工具回执 `exec-8cf2d732-ca03-41fb-823f-d1a6bfa91d5d.png`。对照可辨认主要建筑落位、道路连接、中间庭院及右侧景观带。局部边缘和植被线条被重绘，三名行人可用于使用情景示意，但显得偏大，局部姿态带斜视感。主要空间关系通过外观检查，人物比例与严格俯视表达仍需修正。
+- 鸟瞰输入 `examples/input/site-perspective-02.png`，为 Rhino 8 Perspective 导出。用同一工具和 Skill，锁定机位、塔楼、裙房、庭院及道路，试作暖石材、暖灰铺地和柔和日光。输出 `examples/output/perspective-material-variant.png`，回执 `exec-98c9dda4-af99-435a-8220-98abc02e1407.png`。主要体量和街道关系仍可辨认，局部阴影与材质接缝经重新表现。该轮未添加人物，三图种展示的鸟瞰沿用 T2。
